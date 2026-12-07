@@ -14,6 +14,6 @@ I’m a freelance AI and data engineer based in Frankfurt am Main. Before going 
 
 ## Selected GitHub projects
 
-- **[Open Lakehouse Workspace](https://github.com/sayedmahmod/open-lakehouse-workspace)** — a local workspace for exploring data catalogs, running Spark SQL and working with notebooks, jobs and lineage.
+- **[Boathouse](https://github.com/sayedmahmod/boathouse)** — an open-source, self-hosted web UI for Unity Catalog OSS, Spark SQL and Delta Lake: catalog explorer, SQL editor, notebooks, dashboards, jobs and lineage.
 - **[PolyMoly](https://github.com/sayedmahmod/polymoly)** — one VS Code chat panel for Claude Code, Codex and other coding agents.
 - **[Salary Predictor](https://github.com/sayedmahmod/salary-predictor)** — normalizes job titles and estimates salary bands from multiple data sources.
